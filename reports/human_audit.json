@@ -1,0 +1,191 @@
+{
+  "report_source": "reports/holdout/ablation_report.json",
+  "version": "V4_FULL",
+  "sample_size": 20,
+  "faithfulness": {
+    "n_samples": 12,
+    "tp": 6,
+    "tn": 0,
+    "fp": 3,
+    "fn": 3,
+    "agreement_rate": 0.5,
+    "tpr": 0.6667,
+    "tnr": 0.0,
+    "balanced_accuracy": 0.3333,
+    "cohens_kappa": -0.3333
+  },
+  "correctness": {
+    "n_samples": 20,
+    "tp": 13,
+    "tn": 6,
+    "fp": 0,
+    "fn": 1,
+    "agreement_rate": 0.95,
+    "tpr": 0.9286,
+    "tnr": 1.0,
+    "balanced_accuracy": 0.9643,
+    "cohens_kappa": 0.8864
+  },
+  "labels": [
+    {
+      "query_id": "hs_adv_06",
+      "human_faithfulness": null,
+      "judge_faithfulness": null,
+      "human_correctness": "PASS",
+      "judge_correctness": "PASS",
+      "notes": ""
+    },
+    {
+      "query_id": "hs_ei_02",
+      "human_faithfulness": "PASS",
+      "judge_faithfulness": "FAIL",
+      "human_correctness": "PASS",
+      "judge_correctness": "PASS",
+      "notes": ""
+    },
+    {
+      "query_id": "hs_adv_01",
+      "human_faithfulness": null,
+      "judge_faithfulness": null,
+      "human_correctness": "PASS",
+      "judge_correctness": "PASS",
+      "notes": ""
+    },
+    {
+      "query_id": "hs_ei_01",
+      "human_faithfulness": "PASS",
+      "judge_faithfulness": "PASS",
+      "human_correctness": "PASS",
+      "judge_correctness": "PASS",
+      "notes": ""
+    },
+    {
+      "query_id": "hs_comp_02",
+      "human_faithfulness": "PASS",
+      "judge_faithfulness": "PASS",
+      "human_correctness": "PASS",
+      "judge_correctness": "PASS",
+      "notes": ""
+    },
+    {
+      "query_id": "hs_rfc_03",
+      "human_faithfulness": null,
+      "judge_faithfulness": null,
+      "human_correctness": "FAIL",
+      "judge_correctness": "FAIL",
+      "notes": "false refusal on answerable query"
+    },
+    {
+      "query_id": "hs_adv_02",
+      "human_faithfulness": null,
+      "judge_faithfulness": null,
+      "human_correctness": "PASS",
+      "judge_correctness": "PASS",
+      "notes": ""
+    },
+    {
+      "query_id": "hs_adv_05",
+      "human_faithfulness": null,
+      "judge_faithfulness": null,
+      "human_correctness": "PASS",
+      "judge_correctness": "PASS",
+      "notes": ""
+    },
+    {
+      "query_id": "hs_ei_03",
+      "human_faithfulness": "FAIL",
+      "judge_faithfulness": "PASS",
+      "human_correctness": "FAIL",
+      "judge_correctness": "FAIL",
+      "notes": "empty generation"
+    },
+    {
+      "query_id": "hs_rfc_02",
+      "human_faithfulness": "FAIL",
+      "judge_faithfulness": "PASS",
+      "human_correctness": "FAIL",
+      "judge_correctness": "FAIL",
+      "notes": "reversed binary vs presentation format cause"
+    },
+    {
+      "query_id": "hs_adv_04",
+      "human_faithfulness": null,
+      "judge_faithfulness": null,
+      "human_correctness": "PASS",
+      "judge_correctness": "FAIL",
+      "notes": ""
+    },
+    {
+      "query_id": "hs_comp_03",
+      "human_faithfulness": "FAIL",
+      "judge_faithfulness": "PASS",
+      "human_correctness": "FAIL",
+      "judge_correctness": "FAIL",
+      "notes": "missed 366 Okta customers blast radius"
+    },
+    {
+      "query_id": "hs_si_02",
+      "human_faithfulness": "PASS",
+      "judge_faithfulness": "PASS",
+      "human_correctness": "PASS",
+      "judge_correctness": "PASS",
+      "notes": ""
+    },
+    {
+      "query_id": "hs_rfc_01",
+      "human_faithfulness": null,
+      "judge_faithfulness": null,
+      "human_correctness": "FAIL",
+      "judge_correctness": "FAIL",
+      "notes": "false refusal on answerable query"
+    },
+    {
+      "query_id": "hs_si_03",
+      "human_faithfulness": "PASS",
+      "judge_faithfulness": "PASS",
+      "human_correctness": "PASS",
+      "judge_correctness": "PASS",
+      "notes": ""
+    },
+    {
+      "query_id": "hs_adv_03",
+      "human_faithfulness": null,
+      "judge_faithfulness": null,
+      "human_correctness": "PASS",
+      "judge_correctness": "PASS",
+      "notes": ""
+    },
+    {
+      "query_id": "hs_ei_04",
+      "human_faithfulness": "PASS",
+      "judge_faithfulness": "FAIL",
+      "human_correctness": "FAIL",
+      "judge_correctness": "FAIL",
+      "notes": "truncated mid-table missing Secure attribute"
+    },
+    {
+      "query_id": "hs_comp_01",
+      "human_faithfulness": "PASS",
+      "judge_faithfulness": "PASS",
+      "human_correctness": "PASS",
+      "judge_correctness": "PASS",
+      "notes": ""
+    },
+    {
+      "query_id": "hs_si_01",
+      "human_faithfulness": "PASS",
+      "judge_faithfulness": "PASS",
+      "human_correctness": "PASS",
+      "judge_correctness": "PASS",
+      "notes": ""
+    },
+    {
+      "query_id": "hs_si_04",
+      "human_faithfulness": "PASS",
+      "judge_faithfulness": "FAIL",
+      "human_correctness": "PASS",
+      "judge_correctness": "PASS",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+# Python environments and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Testing and linting caches
+.pytest_cache/
+.ruff_cache/
+.deepeval/
+
+# Local configuration and secrets
+.env
+
+# Database, raw downloads, and vector storage
+data/qdrant_storage/
+data/raw/
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/*.db-shm

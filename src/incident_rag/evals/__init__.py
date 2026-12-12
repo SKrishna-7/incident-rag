@@ -1,0 +1,81 @@
+"""Decoupled two-tier evaluation engine, metrics, LLM judge, and ablation runner."""
+
+from incident_rag.evals.dataset import (
+    load_golden_dataset,
+    summarize_stratification,
+    validate_golden_dataset,
+)
+from incident_rag.evals.judge_calibration import (
+    BinaryAlignmentMetrics,
+    HumanAuditLabel,
+    JudgeCalibrationReport,
+    build_judge_calibration_report,
+    compute_binary_alignment,
+    find_disagreements,
+    format_calibration_markdown,
+    select_stratified_audit_sample,
+)
+from incident_rag.evals.runner import (
+    AblationRunner,
+    AblationSuiteReport,
+    EvaluatedQueryTrace,
+    FailedQueryRecord,
+    VersionEvalReport,
+    format_markdown_diff_table,
+    write_report_artifacts,
+)
+from incident_rag.evals.tier1_metrics import (
+    QueryTier1Result,
+    Tier1AggregateMetrics,
+    aggregate_tier1_metrics,
+    compute_mrr_at_k,
+    compute_ndcg_at_k,
+    compute_percentile,
+    compute_recall_at_k,
+    evaluate_rag_response,
+    evaluate_retrieval_query,
+    extract_ranked_parent_ids,
+)
+from incident_rag.evals.tier2_judge import (
+    CORRECTNESS_JUDGE_PROMPT,
+    FAITHFULNESS_JUDGE_PROMPT,
+    QueryTier2Result,
+    Tier2AggregateMetrics,
+    Tier2Judge,
+)
+
+__all__ = [
+    "CORRECTNESS_JUDGE_PROMPT",
+    "FAITHFULNESS_JUDGE_PROMPT",
+    "AblationRunner",
+    "AblationSuiteReport",
+    "BinaryAlignmentMetrics",
+    "EvaluatedQueryTrace",
+    "FailedQueryRecord",
+    "HumanAuditLabel",
+    "JudgeCalibrationReport",
+    "QueryTier1Result",
+    "QueryTier2Result",
+    "Tier1AggregateMetrics",
+    "Tier2AggregateMetrics",
+    "Tier2Judge",
+    "VersionEvalReport",
+    "aggregate_tier1_metrics",
+    "build_judge_calibration_report",
+    "compute_binary_alignment",
+    "compute_mrr_at_k",
+    "compute_ndcg_at_k",
+    "compute_percentile",
+    "compute_recall_at_k",
+    "evaluate_rag_response",
+    "evaluate_retrieval_query",
+    "extract_ranked_parent_ids",
+    "find_disagreements",
+    "format_calibration_markdown",
+    "format_markdown_diff_table",
+    "load_golden_dataset",
+    "select_stratified_audit_sample",
+    "summarize_stratification",
+    "validate_golden_dataset",
+    "write_report_artifacts",
+]
